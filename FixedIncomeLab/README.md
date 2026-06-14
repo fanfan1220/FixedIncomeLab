@@ -154,6 +154,6 @@ All charts are built with Plotly. HTML chart export works without extra system d
 - Excel upload fails: ensure `openpyxl` is installed and the file extension is `.xlsx` or `.xls`.
 - CSV upload fails: confirm the file has headers and includes the required columns shown above.
 - Yield curve looks 100x too high or low: use either decimal yields such as `0.0525` or percentage yields such as `5.25`; the app auto-converts percentage-like inputs.
-- PNG/SVG export unavailable: install `kaleido`; HTML export works without it.
+- PNG/SVG export unavailable on Streamlit Cloud: this is usually caused by Kaleido requiring Chrome in the cloud runtime. The app keeps HTML export available and shows a non-fatal message for PNG/SVG.
 - App is slow after many parameter changes: use the app menu to rerun or clear cache; heavy Monte Carlo and surface computations are cached with `st.cache_data`.
 - Public CSV URL fails: some data vendors block direct requests. Download the CSV locally and upload it instead.

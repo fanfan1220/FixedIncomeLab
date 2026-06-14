@@ -723,9 +723,9 @@ def show_chart(fig, name):
         try:
             c2.download_button("PNG", data=fig.to_image(format="png"), file_name=f"{name}.png", mime="image/png", width="stretch")
             c3.download_button("SVG", data=fig.to_image(format="svg"), file_name=f"{name}.svg", mime="image/svg+xml", width="stretch")
-        except ValueError:
-            c2.info("PNG 需安装 kaleido")
-            c3.info("SVG 需安装 kaleido")
+        except Exception:
+            c2.info("PNG 云端导出不可用")
+            c3.info("SVG 云端导出不可用")
 
 
 def plot_paths(timeline, paths, title, line_color, y_title="Value", max_lines=90):
