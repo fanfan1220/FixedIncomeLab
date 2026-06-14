@@ -148,6 +148,12 @@ Open the `Model Validation` tab before deployment or demos. It checks:
 
 All charts are built with Plotly. HTML chart export works without extra system dependencies. PNG/SVG export uses Kaleido.
 
+## Author
+
+Created by **王文湛**.
+
+Project focus: fixed income research, credit risk modeling, yield curve calibration, and quantitative portfolio analytics.
+
 ## Troubleshooting
 
 - `ModuleNotFoundError`: confirm Streamlit Cloud is reading `FixedIncomeLab/requirements.txt`.

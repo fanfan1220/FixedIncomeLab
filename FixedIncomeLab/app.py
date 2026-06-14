@@ -877,6 +877,11 @@ def add_pricing_model_research_notes(model):
 def sidebar_lab():
     st.sidebar.title("FixedIncomeLab")
     st.sidebar.caption("Bloomberg Terminal × QuantLib Teaching Tool")
+    st.sidebar.markdown("---")
+    st.sidebar.markdown("### Author")
+    st.sidebar.markdown("**王文湛**")
+    st.sidebar.markdown("Fixed Income Quant Research Lab")
+    st.sidebar.markdown("---")
     st.sidebar.radio("Theme", ["Dark Mode", "Light Mode"], key="theme_mode", horizontal=True)
     st.sidebar.radio("Learning Mode", ["Beginner Mode", "Graduate Mode"], key="learning_mode", horizontal=True)
     if st.session_state.get("learning_mode") == "Graduate Mode":
