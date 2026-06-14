@@ -1,0 +1,7 @@
+streamlit>=1.46
+plotly>=5.22
+numpy>=1.26
+scipy>=1.11
+pandas>=2.2
+openpyxl>=3.1
+kaleido>=0.2.1

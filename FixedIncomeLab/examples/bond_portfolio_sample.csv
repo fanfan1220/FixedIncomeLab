@@ -1,0 +1,6 @@
+bond_id,face,coupon,maturity,ytm,frequency,rating,sector
+UST-2027,1000000,0.0425,2.2,0.041,2,Treasury,Sovereign
+CORP-A-2029,750000,0.055,4.8,0.056,2,A,Industrial
+MUNI-2031,500000,0.038,6.5,0.039,2,AA,Municipal
+CORP-B-2034,650000,0.0625,9.0,0.064,2,BBB,Financial
+UST-2044,900000,0.0475,19.0,0.048,2,Treasury,Sovereign
